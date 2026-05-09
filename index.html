@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Logo_Kementerian_Agama.svg/512px-Logo_Kementerian_Agama.svg.png" class="logo" />
+
+      <h1>UJIAN MADRASAH ONLINE</h1>
+      <h2>MTs Nurul Huda Pagedongan</h2>
+      <p>Tahun Ajaran 2025 / 2026</p>
+
+      <div class="card-form">
+        <h3>Identitas Peserta</h3>
+
+        <input type="text" id="nama" placeholder="Masukkan Nama Lengkap" />
+
+        <select id="kelas">
+          <option value="">Pilih Kelas</option>
+          <option>IX A</option>
+          <option>IX B</option>
+          <option>IX C</option>
+        </select>
+
+        <p class="info">
+          Isi nama dan kelas dengan benar sebelum memulai ujian.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <h2 class="judul">Jadwal Ujian Madrasah</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="status" id="status1">Menunggu</span>
+        <h3>IPS</h3>
+        <p>Sabtu, 9 Mei 2026</p>
+        <h4>07.30 - 09.30 WIB</h4>
+
+        <button id="btn1"
+          onclick="mulaiUjian('https://forms.gle/3GMXZX6WFs6384UFA')">
+          Masuk Ujian
+        </button>
+      </div>
+
+      <div class="card">
+        <span class="status" id="status2">Menunggu</span>
+        <h3>Bahasa Jawa</h3>
+        <p>Sabtu, 9 Mei 2026</p>
+        <h4>10.00 - 11.30 WIB</h4>
+
+        <button id="btn2"
+          onclick="mulaiUjian('https://forms.gle/AVCZjCxcDX3uj5ME6')">
+          Masuk Ujian
+        </button>
+      </div>
+
+      <div class="card">
+        <span class="status" id="status3">Menunggu</span>
+        <h3>Bahasa Arab</h3>
+        <p>Senin, 11 Mei 2026</p>
+        <h4>07.30 - 09.30 WIB</h4>
+
+        <button id="btn3"
+          onclick="mulaiUjian('https://forms.gle/4tDKZuwfQWuBoN3r6')">
+          Masuk Ujian
+        </button>
+      </div>
+
+      <div class="card">
+        <span class="status" id="status4">Menunggu</span>
+        <h3>Informatika</h3>
+        <p>Senin, 11 Mei 2026</p>
+        <h4>10.00 - 11.30 WIB</h4>
+
+        <button id="btn4"
+          onclick="mulaiUjian('https://forms.gle/KhYTuq6zCLorENVu7')">
+          Masuk Ujian
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    © 2026 MTs Nurul Huda Pagedongan
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
